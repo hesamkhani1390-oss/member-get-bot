@@ -1,1 +1,4 @@
+
 python-telegram-bot[webhooks]==22.8
+psycopg2-binary==2.9.10
+
